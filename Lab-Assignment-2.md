@@ -22,9 +22,11 @@ Home Page:
 [[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%202/Documentation/Home%20Page.jpeg.png]]
 
 Home page with local storage:
+
 [[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%202/Documentation/Home%20Page%20with%20local%20storage.jpeg]]
 
 Home page with maps and weather details:
+
 [[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%202/Documentation/Home%20Page%20with%20map%20details.jpeg.png]]
 
 
