@@ -22,5 +22,5 @@ Mashup page with text translator to various languages
 
 Mashup page with snap shots of the query from Youtube videos
 
-[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%203/Documentation/Mashup%20page%20with%20results2.jpeg]]
+### [[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%203/Documentation/Mashup%20page%20with%20results2.jpeg]]
 
