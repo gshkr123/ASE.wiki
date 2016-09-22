@@ -11,11 +11,11 @@ Android Emmulator Page
 
 Login Page
 
-[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%204/Documentation/LoginScreen.png]]
+[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%204/Documentation/LoginScreen1.png]]
 
 Login Page with credentials
 
-[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%204/Documentation/LoginScreen1.png]]
+[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%204/Documentation/LoginScreen2.png]]
 
 Maps Location Page
 
