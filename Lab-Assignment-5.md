@@ -40,7 +40,7 @@ Mashup 1 - Sentiment Analysis
 
 Face Recognition
 
-[[https://github.com/gshkr123/ASE/blob/f85ece790b96f259853d00c8f7ad5130cb7ada1f/Lab%20Assignment%205/Documentation/Facerecogmob.PNG]]
+[[https://github.com/gshkr123/ASE/blob/8551d32c0e7180ceb0e112c12692b7206bbce5f4/Lab%20Assignment%205/Documentation/Facerecogmob.PNG]]
 
 Here in this assignment we have learned about creating a single application in various platforms i.e. web pages and a smartphone platform simultaneously using ionic framework.
 
