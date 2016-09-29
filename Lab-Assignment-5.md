@@ -42,5 +42,9 @@ Face Recognition
 
 [[https://github.com/gshkr123/ASE/blob/8551d32c0e7180ceb0e112c12692b7206bbce5f4/Lab%20Assignment%205/Documentation/Facerecogmob.PNG]]
 
+##Test Cases
+
+[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%205/Documentation/Test%20Cases.PNG]]
+
 Here in this assignment we have learned about creating a single application in various platforms i.e. web pages and a smartphone platform simultaneously using ionic framework.
 
