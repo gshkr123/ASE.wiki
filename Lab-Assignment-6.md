@@ -4,7 +4,7 @@ Name : Sri Harsha Kumar Raja Golla
 
 Class Id : 15
 
-The assigment consists of creating a sign up page with a photograph and on sign uo we will be redirected to Home page where we can see our present location with our photo as a marker. Below are the screenshots of the application
+The assignment consists of creating a sign up page with a photograph and on sign uo we will be redirected to Home page where we can see our present location with our photo as a marker. Below are the screenshots of the application
 
 ## Login Page
 
