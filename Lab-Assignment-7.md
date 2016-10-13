@@ -40,9 +40,9 @@ Weather Mashup with settings option in Web
 
 [[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%207/Documentation/settingsw.PNG]]
 
-Weather Mashup with settings option in Web
+Weather Mashup with settings option in Android
 
-[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%207/Documentation/weatherform.PNG]]
+[[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignment%207/Documentation/settingsm.PNG]]
 
 Geolocation Cordovo Plugin
 
