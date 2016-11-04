@@ -46,4 +46,4 @@ Here we can see that from the 4 users created and shown in Home page we can only
 
 [[https://github.com/gshkr123/ASE/blob/ASE-Branch/Lab%20Assignemnt%2010/Documentation/AWS%20Success.png]]
 
-[AWS Link](labassignment10.e9utm3jq49.us-west-2.elasticbeanstalk.com)
+AWS Link - labassignment10.e9utm3jq49.us-west-2.elasticbeanstalk.com
